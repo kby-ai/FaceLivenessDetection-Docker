@@ -1,103 +1,115 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/dev?id=7086930298279250852" target="_blank">
-    <img alt="" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
+    <img alt="KBY-AI: face recognition, liveness detection, and ID verification SDKs" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
   </a>  
 </p>
 
-### Our facial recognition algorithm is globally top-ranked by NIST in the FRVT 1:1 leaderboards. <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>  
-[Latest NIST FRVT evaluation report 2024-12-20](https://pages.nist.gov/frvt/html/frvt11.html)  
+# Face Liveness Detection Server SDK for Linux and Docker
 
-![FRVT Sheet](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+This repository demonstrates the KBY-AI face liveness detection (face anti-spoofing) server SDK for Linux, delivered as a Dockerized Flask API. You can test liveness detection with both image files and base64-encoded images.
 
-#### 🆔 ID Document Liveness Detection - Linux - [Here](https://web.kby-ai.com)  <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
-#### 🤗 Hugging Face - [Here](https://huggingface.co/kby-ai)
-#### 📚 Product & Resources - [Here](https://github.com/kby-ai/Product)
-#### 🛟 Help Center - [Here](https://docs.kby-ai.com)
-#### 💼 KYC Verification Demo - [Here](https://github.com/kby-ai/KYC-Verification-Demo-Android)
-#### 🙋‍♀️ Docker Hub - [Here](https://hub.docker.com/r/kbyai/face-liveness-detection)
+The SDK can be customized to meet your specific requirements.
+
+## Quick Start
+
+Pull and run the prebuilt Docker image:
+
 ```bash
 sudo docker pull kbyai/face-liveness-detection:latest
 sudo docker run -e LICENSE="xxxxx" -p 8080:8080 -p 9000:9000 kbyai/face-liveness-detection:latest
 ```
-# FaceLivenessDetection-Docker
-## Overview
 
-This repository demonstrates an advanced `face liveness detection` technology implemented via a `Dockerized Flask API`.<br/>
-It includes features that allow for testing `face liveness detection` using both image files and `base64-encoded` images.
+## Resources
 
-> In this repo, we integrated `KBY-AI`'s `Face Liveness Detection` solution into `Linux Server SDK` by `docker container`.<br/>
-> We can customize the `SDK` to align with your specific requirements.
+- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
+- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
+- **Docker Hub:** [kbyai/face-liveness-detection](https://hub.docker.com/r/kbyai/face-liveness-detection)
+- **Hugging Face:** [KBY-AI on Hugging Face](https://huggingface.co/kby-ai)
+- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
+- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
 
-### ◾FaceSDK(Server) Details
-  | 🔽 Face Liveness Detection      | Face Recognition |
+## NIST FRTE Evaluation
+
+KBY-AI's face recognition algorithm is ranked among the top performers in the NIST Face Recognition Technology Evaluation (FRTE) 1:1, formerly known as FRVT. See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
+
+![KBY-AI results in the NIST FRTE 1:1 evaluation, 2024-12-20](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+
+### Face SDK (Server) Features
+
+  | Face Liveness Detection (this repository)      | Face Recognition |
   |------------------|------------------|
   | <b>Face Detection</b>        | Face Detection    |
-  | <b>Face Liveness Detection</b>        | Face Recognition(Face Matching or Face Comparison)    |
+  | <b>Face Liveness Detection</b>        | Face Recognition (Face Matching)    |
   | <b>Pose Estimation</b>        | Pose Estimation    |
-  | <b>68 points Face Landmark Detection</b>        | 68 points Face Landmark Detection    |
-  | <b>Face Quality Calculation</b>        | Face Occlusion Detection        |
+  | <b>68-Point Face Landmark Detection</b>        | 68-Point Face Landmark Detection    |
+  | <b>Face Quality Calculation</b>        | Face Quality Calculation        |
   | <b>Face Occlusion Detection</b>        | Face Occlusion Detection        |
   | <b>Eye Closure Detection</b>        | Eye Closure Detection       |
   | <b>Mouth Opening Check</b>        | Mouth Opening Check        |
 
-### ◾FaceSDK(Server) Product List
+### Face SDK (Server) Repositories
+
   | No.      | Repository | SDK Details |
   |------------------|------------------|------------------|
-  | ➡️        | <b>[Face Liveness Detection - Linux](https://github.com/kby-ai/FaceLivenessDetection-Docker)</b>    | <b>Face Livness Detection</b> |
-  | 2        | [Face Liveness Detection - Windows](https://github.com/kby-ai/FaceLivenessDetection-Windows)    | Face Livness Detection |
-  | 3        | [Face Liveness Detection - C#](https://github.com/kby-ai/FaceLivenessDetection-CSharp-.Net)    | Face Livness Detection |
+  | ➡️        | <b>[Face Liveness Detection - Linux](https://github.com/kby-ai/FaceLivenessDetection-Docker)</b>    | <b>Face Liveness Detection</b> |
+  | 2        | [Face Liveness Detection - Windows](https://github.com/kby-ai/FaceLivenessDetection-Windows)    | Face Liveness Detection |
+  | 3        | [Face Liveness Detection - C#](https://github.com/kby-ai/FaceLivenessDetection-CSharp-.Net)    | Face Liveness Detection |
   | 4        | [Face Recognition - Linux](https://github.com/kby-ai/FaceRecognition-Docker)    | Face Recognition |
   | 5        | [Face Recognition - Windows](https://github.com/kby-ai/FaceRecognition-Windows)    | Face Recognition |
   | 6        | [Face Recognition - C#](https://github.com/kby-ai/FaceRecognition-CSharp-.NET)    | Face Recognition |
 
-> To get `Face SDK(mobile)`, please visit products [here](https://github.com/kby-ai/Product):<br/>
+> Looking for the mobile version? See the [KBY-AI product catalog](https://github.com/kby-ai/Product).
 
 ## Try the API
+
 ### Online Demo
-  You can test the SDK using images from the following URL:
-  `https://web.kby-ai.com`
-  
-  ![image](https://github.com/kby-ai/FaceLivenessDetection-Docker/assets/125717930/4fd2c1ca-3552-4c6e-b8c2-4a12d7c92ca6)
+
+Test the SDK with your own images in the [KBY-AI online demo](https://web.kby-ai.com).
+
+  ![Face liveness detection server example](https://github.com/kby-ai/FaceLivenessDetection-Docker/assets/125717930/4fd2c1ca-3552-4c6e-b8c2-4a12d7c92ca6)
 
 ### Postman
-  To test the `API`, you can use `Postman`. Here are the endpoints for testing:
-  - Test with an image file: Send a `POST` request to `http://18.221.33.238:8080/check_liveness`.
-  - Test with a `base64-encoded` image: Send a `POST` request to `http://18.221.33.238:8080/check_liveness_base64`.
 
-    You can download the `Postman` collection to easily access and use these endpoints. [click here](https://github.com/kby-ai/FaceLivenessDetection-Docker/blob/main/postman/kby-ai-live.postman_collection.json)
-    
-    ![image](https://github.com/kby-ai/FaceLivenessDetection-Docker/assets/125717930/b24b1145-08af-46ca-8ffa-65aa020749b4)
+  You can test the API with Postman using these endpoints:
+  - Image file: send a `POST` request to `http://18.221.33.238:8080/check_liveness`.
+  - Base64-encoded image: send a `POST` request to `http://18.221.33.238:8080/check_liveness_base64`.
 
+    Download the [Postman collection](https://github.com/kby-ai/FaceLivenessDetection-Docker/blob/main/postman/kby-ai-live.postman_collection.json) to get started quickly.
+
+    ![Face liveness detection server example](https://github.com/kby-ai/FaceLivenessDetection-Docker/assets/125717930/b24b1145-08af-46ca-8ffa-65aa020749b4)
 
 ## SDK License
 
-This project uses `KBY-AI`'s `Face Liveness Detection` `Server SDK`, which requires a license per machine.
+This SDK requires a license for each machine it runs on.
 
-- The code below shows how to use the license: https://github.com/kby-ai/FaceLivenessDetection-Docker/blob/6aafd08dba5093600008ec66df39f362e53f9bb8/app.py#L36-L48
+This code shows how to activate the SDK with your license key:
 
-- To request the license, please provide us with the `machine code` obtained from the `getMachineCode` function.
+https://github.com/kby-ai/FaceLivenessDetection-Docker/blob/6aafd08dba5093600008ec66df39f362e53f9bb8/app.py#L36-L48
 
-#### Please contact us:</br>
-🧙`Email:` contact@kby-ai.com</br>
-🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
-🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
-🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
-  
-## How to run
+To request a license, send us the machine code returned by the `getMachineCode` function:
+
+- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
+- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
+- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
+- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+
+## How to Run
 
 ### 1. System Requirements
+
   - CPU: 2 cores or more (Recommended: 8 cores)
   - RAM: 4 GB or more (Recommended: 8 GB)
   - HDD: 4 GB or more (Recommended: 8 GB)
   - OS: Ubuntu 20.04 or later
-  - Dependency: OpenVINO™ Runtime (Version: 2022.3)
+  - Dependencies: OpenVINO™ Runtime 2022.3
 
 ### 2. Setup and Test
-  - Clone the project:
+
+  - Clone the repository:
     ```bash
     git clone https://github.com/kby-ai/FaceLivenessDetection-Docker.git
     ```
-  - Download the model from `Google Drive`: [click here](https://drive.google.com/file/d/1bYl0p5uHXuTQoETdbRwYLpd3huOqA3wY/view?usp=share_link)
+  - Download the [model files from Google Drive](https://drive.google.com/file/d/1bYl0p5uHXuTQoETdbRwYLpd3huOqA3wY/view?usp=share_link).
     ```bash
     cd FaceLivenessDetection-Docker
     
@@ -105,96 +117,96 @@ This project uses `KBY-AI`'s `Face Liveness Detection` `Server SDK`, which requi
     
     unzip data.zip
     ```
-  - Build the `Docker` image:
+  - Build the Docker image:
     ```bash
     sudo docker build --pull --rm -f Dockerfile -t kby-ai-live:latest .
     ```
-  - Run the `Docker` container:
+  - Run the Docker container:
     ```bash
     sudo docker run -v ./license.txt:/home/openvino/kby-ai-live/license.txt -p 8080:8080 kby-ai-live
     ```
-  - Send us the `machine code` and then we will give you a `license key`.
-    
-    After that, update the `license.txt` file by overwriting the `license key` that you received. Then, run the `Docker` container again.
-    
-    ![image](https://github.com/kby-ai/FaceLivenessDetection-Docker/assets/125717930/216f1306-a758-4e47-a8fe-159f3c84f53b)
-    
-    ![image](https://github.com/kby-ai/FaceLivenessDetection-Docker/assets/125717930/2eff3496-abc2-4e70-bee1-4195375f42e6)
+  - Send us the machine code to receive your license key.
 
+    Then replace the contents of `license.txt` with the license key you received, and run the Docker container again.
 
-  - To test the API, you can use `Postman`. Here are the endpoints for testing:
+    ![Face liveness detection server example](https://github.com/kby-ai/FaceLivenessDetection-Docker/assets/125717930/216f1306-a758-4e47-a8fe-159f3c84f53b)
 
-    Test with an image file: Send a `POST` request to `http://{xx.xx.xx.xx}:8080/check_liveness`.
-    
-    Test with a `base64-encoded` image: Send a `POST` request to `http://{xx.xx.xx.xx}:8080/check_liveness_base64`.
-    
-    You can download the `Postman` collection to easily access and use these endpoints. [click here](https://github.com/kby-ai/FaceLivenessDetection-Docker/blob/main/postman/kby-ai-live.postman_collection.json)   
+    ![Face liveness detection server example](https://github.com/kby-ai/FaceLivenessDetection-Docker/assets/125717930/2eff3496-abc2-4e70-bee1-4195375f42e6)
 
-### 3. Execute the Gradio demo
-  - Setup Gradio
-    Ensure that you have the necessary dependencies installed. 
-    
-    `Gradio` requires `Python 3.6` or above. 
-    
-    You can install `Gradio` using `pip` by running the following command:
+  - Test the API with Postman using these endpoints:
+
+    Image file: send a `POST` request to `http://{xx.xx.xx.xx}:8080/check_liveness`.
+
+    Base64-encoded image: send a `POST` request to `http://{xx.xx.xx.xx}:8080/check_liveness_base64`.
+
+    Download the [Postman collection](https://github.com/kby-ai/FaceLivenessDetection-Docker/blob/main/postman/kby-ai-live.postman_collection.json) to get started quickly.   
+
+### 3. Run the Gradio Demo
+
+  - Install Gradio
+    Make sure the required dependencies are installed.
+
+    Gradio requires Python 3.6 or later.
+
+    Install Gradio with pip:
     ```bash
     pip install gradio
     ```
-  - Run the demo
-    Run it using the following command:
+  - Run the demo:
     ```bash
     cd gradio
     python demo.py
     ```
-  - You can test within the following URL:    
-    `http://127.0.0.1:9000 `   
+  - Open the demo at `http://127.0.0.1:9000`.
+
 ## About SDK
 
 ### 1. Initializing the SDK
 
-- Step One
+**Step 1**
 
-  First, obtain the machine code for activation and request a license based on the `machine code`.
+  Get the machine code and use it to request a license.
   ```python
   machineCode = getMachineCode()
   print("machineCode: ", machineCode.decode('utf-8'))
   ```
-  
-- Step Two
 
-  Next, activate the SDK using the received license.
+**Step 2**
+
+  Activate the SDK with the license you received.
   ```python
   setActivation(license.encode('utf-8'))
   ```  
-  If activation is successful, the return value will be `SDK_SUCCESS`. Otherwise, an error value will be returned.
+  Returns `SDK_SUCCESS` if activation succeeds, or an error code otherwise.
 
-- Step Three
+**Step 3**
 
-  After activation, call the initialization function of the SDK.
+  After activation, initialize the SDK.
   ```python
   initSDK("data".encode('utf-8'))
   ```
-  The first parameter is the path to the model.
+  The parameter is the path to the model.
 
-  If initialization is successful, the return value will be `SDK_SUCCESS`. Otherwise, an error value will be returned.
+  Returns `SDK_SUCCESS` if initialization succeeds, or an error code otherwise.
 
-### 2. Enum and Structure
+### 2. Enumerations and Structures
+
   - SDK_ERROR
-  
-    This enumeration represents the return value of the `initSDK` and `setActivation` functions.
+
+    Return values of the `initSDK` and `setActivation` functions.
 
     | Feature| Value | Name |
     |------------------|------------------|------------------|
     | Successful activation or initialization        | 0    | SDK_SUCCESS |
     | License key error        | -1    | SDK_LICENSE_KEY_ERROR |
-    | AppID error (Not used in Server SDK)       | -2    | SDK_LICENSE_APPID_ERROR |
+    | App ID error (not used in the server SDK)       | -2    | SDK_LICENSE_APPID_ERROR |
     | License expiration        | -3    | SDK_LICENSE_EXPIRED |
     | Not activated      | -4    | SDK_NO_ACTIVATED |
     | Failed to initialize SDK       | -5    | SDK_INIT_ERROR |
 
 - FaceBox
-  
-    This structure represents the output of the face detection function.
+
+    The output of the face detection function.
 
     | Feature| Type | Name |
     |------------------|------------------|------------------|
@@ -207,34 +219,37 @@ This project uses `KBY-AI`'s `Face Liveness Detection` `Server SDK`, which requi
     | Eye closure (0 ~ 1)       | float    | left_eye_closed, right_eye_closed |
     | Face occlusion (0 ~ 1)       | float    | face_occlusion |
     | Mouth opening (0 ~ 1)       | float    | mouth_opened |
-    | 68 points facial landmark        | float[]    | landmarks_68 |
-  
-    > 68 points facial landmark
-    
-    <img src="https://user-images.githubusercontent.com/125717930/235560305-ee1b6a39-5dab-4832-a214-732c379cabfd.png" width=500/>
+    | 68-point facial landmarks        | float[]    | landmarks_68 |
+
+    > 68-point facial landmarks
+
+    <img alt="68-point facial landmark diagram" src="https://user-images.githubusercontent.com/125717930/235560305-ee1b6a39-5dab-4832-a214-732c379cabfd.png" width=500/>
 
 ### 3. APIs
+
   - Face Detection
-  
-    The `Face SDK` provides a single API for detecting faces, performing `liveness detection`, determining `face orientation` (yaw, roll, pitch), assessing `face quality`, detecting `facial occlusion`, `eye closure`, `mouth opening`, and identifying `facial landmarks`.
-    
-    The function can be used as follows:
+
+    A single function detects faces and returns face liveness, face orientation (yaw, roll, pitch), face quality, facial occlusion, eye closure, mouth opening, and facial landmarks.
+
+    Example:
 
     ```python
     faceBoxes = (FaceBox * maxFaceCount)()
     faceCount = faceDetection(image_np, image_np.shape[1], image_np.shape[0], faceBoxes, maxFaceCount)
     ```
-    
-    This function requires 5 parameters.
-    * The first parameter: the byte array of the `RGB` image buffer.
-    * The second parameter: the width of the image.
-    * The third parameter: the height of the image.
-    * The fourth parameter: the `FaceBox` array allocated with `maxFaceCount` for storing the detected faces.
-    * The fifth parameter: the count allocated for the maximum `FaceBox` objects.
 
-    The function returns the count of the detected face.
+    Parameters:
+
+    * Byte array of the RGB image buffer.
+    * Width of the image.
+    * Height of the image.
+    * The `FaceBox` array allocated with `maxFaceCount` for storing the detected faces.
+    * Maximum number of `FaceBox` objects.
+
+    It returns the number of detected faces.
 
 ### 4. Thresholds
-  The default thresholds are as the following below:
-  https://github.com/kby-ai/FaceLivenessDetection-Docker/blob/1e89ec05f49d55807164a92d19abc5149054ce2a/app.py#L17-L29
 
+  Default thresholds:
+
+  https://github.com/kby-ai/FaceLivenessDetection-Docker/blob/1e89ec05f49d55807164a92d19abc5149054ce2a/app.py#L17-L29
